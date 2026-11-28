@@ -4,6 +4,10 @@
 
 同时这也是一个 [DeepSeek Harness](https://github.com/deepseek-ai) 的 skill：放进 `~/.dsh/skills/` 就能在会话里直接调用。
 
+![效果预览](docs/preview.png)
+
+<sub>由 `examples/report.md` 转换而成，预览图为 PDF 渲染（非 WPS 截图），字形与实际输出略有差异。</sub>
+
 ## 输出效果
 
 | 项 | 值 |
