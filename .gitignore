@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 生成物
+out/
+dist/
+*.docx
+!assets/reference.docx
+
+.DS_Store
+Thumbs.db
